@@ -1,0 +1,82 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Ultimate Casino — Портфолио</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<!-- Начало блока <header class="topbar"> -->
+<header class="topbar">
+<!-- Начало блока <div class="logo" id="logo">🎰 Ultimate Casino</div> -->
+  <div class="logo" id="logo">🎰 Ultimate Casino</div>
+<!-- Начало блока <div class="controls"> -->
+  <div class="controls">
+    <button id="themeToggle">🌗</button>
+    <button id="openMenuBtn">☰</button>
+  </div>
+</header>
+
+<main id="app">
+<!-- Начало блока <section id="loginScreen" class="panel"> -->
+  <section id="loginScreen" class="panel">
+    <h2>Вход</h2>
+    <input id="username" placeholder="Введите имя" />
+<!-- Начало блока <div class="avatar-select" id="avatarSelect"> -->
+    <div class="avatar-select" id="avatarSelect">
+      <img src="assets/img/avatar1.png" class="avatar sel" data-name="avatar1.png"/>
+      <img src="assets/img/avatar2.png" class="avatar" data-name="avatar2.png"/>
+      <img src="assets/img/avatar3.png" class="avatar" data-name="avatar3.png"/>
+    </div>
+<!-- Начало блока <div class="row"> -->
+    <div class="row">
+      <button id="btnLogin">Войти</button>
+    </div>
+    <p class="small">Вся информация хранится локально в браузере.</p>
+  </section>
+
+<!-- Начало блока <section id="casinoScreen" class="panel hidden"> -->
+  <section id="casinoScreen" class="panel hidden">
+<!-- Начало блока <div class="top-info"> -->
+    <div class="top-info">
+<!-- Начало блока <div class="user"> -->
+      <div class="user">
+        <img id="userAvatar" src="assets/img/avatar1.png" class="avatarSmall"/>
+<!-- Начало блока <div><span id="userName"></span></div> -->
+        <div><span id="userName"></span></div>
+      </div>
+<!-- Начало блока <div class="balance">Баланс: <span id="balanceVal">0</span> 💰</div> -->
+      <div class="balance">Баланс: <span id="balanceVal">0</span> 💰</div>
+    </div>
+
+    <nav class="game-menu" id="gameMenu">
+      <button data-game="lobby">Лобби</button>
+      <button data-game="wheel">Колесо</button>
+      <button data-game="slots">Слоты</button>
+      <button data-game="dice">Кубик</button>
+      <button data-game="guess">Угадай число</button>
+      <button data-game="blackjack">Блэкджек</button>
+      <button data-game="shop">Магазин</button>
+      <button data-game="history">История</button>
+      <button data-game="achievements">Ачивки</button>
+      <button data-game="settings">Настройки</button>
+    </nav>
+
+<!-- Начало блока <section id="gameArea" class="game-area"></section> -->
+    <section id="gameArea" class="game-area"></section>
+
+<!-- Начало блока <div class="bottom-controls"> -->
+    <div class="bottom-controls">
+      <button id="dailyBonusBtn">🎁 Бонус (ежедневно)</button>
+      <button id="cheatMobileBtn">Секрет (топ 5 тапов)</button>
+      <button id="logoutBtn">Выйти</button>
+    </div>
+  </section>
+</main>
+
+<!-- modules -->
+<script type="module" src="main.js"></script>
+</body>
+</html>

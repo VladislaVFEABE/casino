@@ -1,0 +1,58 @@
+
+/* Стили для элемента :root */
+:root{
+  --bg:#0f0f12; --panel:#17171a; --accent:#f6b93b; --text:#ffffff;
+}
+/* Стили для элемента * */
+*{box-sizing:border-box}
+/* Стили для общего фона и базовых элементов */
+body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:linear-gradient(180deg,#0b0b0f, #15151a);color:var(--text);-webkit-font-smoothing:antialiased}
+/* Стили для элемента .topbar */
+.topbar{position:sticky;top:0;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:rgba(0,0,0,0.25);backdrop-filter:blur(6px);z-index:20}
+/* Стили для элемента .logo */
+.logo{font-weight:700;display:flex;align-items:center;gap:8px}
+/* Стили для элемента .controls button */
+.controls button{background:transparent;border:0;color:var(--text);font-size:18px;margin-left:8px;cursor:pointer}
+/* Стили для элемента .panel */
+.panel{max-width:980px;margin:18px auto;padding:16px;background:var(--panel);border-radius:12px;box-shadow:0 6px 24px rgba(0,0,0,.6)}
+/* Стили для элемента .hidden */
+.hidden{display:none}
+/* Стили для элемента input */
+input{padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);width:100%;margin:8px 0;background:#0b0b0d;color:var(--text)}
+/* Стили для элемента .avatar-select */
+.avatar-select{display:flex;gap:8px;margin:8px 0}
+/* Стили для элемента .avatar */
+.avatar{width:64px;height:64px;border-radius:10px;object-fit:cover;cursor:pointer;border:2px solid transparent}
+/* Стили для элемента .avatar.sel */
+.avatar.sel{border-color:var(--accent)}
+/* Стили для элемента .row */
+.row{display:flex;gap:8px}
+/* Стили для элемента button */
+button{padding:10px 12px;border-radius:10px;border:0;background:var(--accent);color:#000;font-weight:700;cursor:pointer}
+/* Стили для элемента .top-info */
+.top-info{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+/* Стили для элемента .user */
+.user{display:flex;align-items:center;gap:8px}
+/* Стили для элемента .avatarSmall */
+.avatarSmall{width:46px;height:46px;border-radius:50%}
+/* Стили для элемента .game-menu */
+.game-menu{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+/* Стили для элемента .game-area */
+.game-area{min-height:320px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:12px;border-radius:8px}
+/* Стили для элемента .bottom-controls */
+.bottom-controls{display:flex;gap:8px;justify-content:center;margin-top:12px}
+
+/* mobile adjustments */
+/* Стили для элемента @media (max-width:600px) */
+@media (max-width:600px){
+/* Стили для элемента .avatar */
+  .avatar{width:48px;height:48px}
+/* Стили для элемента .game-menu */
+  .game-menu{overflow:auto;white-space:nowrap}
+/* Стили для элемента .game-area */
+  .game-area{min-height:420px;padding:10px}
+}
+
+/* toasts */
+/* Стили для элемента .toast */
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;padding:10px 16px;background:#111;border-radius:10px;border:1px solid var(--accent);color:var(--text);z-index:1000}
